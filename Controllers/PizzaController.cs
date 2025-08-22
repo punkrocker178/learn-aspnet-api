@@ -44,7 +44,7 @@ public class PizzaController : ControllerBase
     {
         await _pizzaDb.Pizzas.AddAsync(pizza);
         await _pizzaDb.SaveChangesAsync();
-        return CreatedAtAction(nameof(Get), new { pizza.Id }, pizza);
+        return CreatedAtAction(nameof(Get), new { pizza.Id }, pizza.Id);
         // PizzaService.Add(pizza);
     }
 
