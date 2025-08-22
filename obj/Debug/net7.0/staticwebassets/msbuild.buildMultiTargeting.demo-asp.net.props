@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="../build/demo-asp.net.props" />
-</Project>
