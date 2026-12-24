@@ -3,11 +3,11 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Infrastructure;
 using Microsoft.EntityFrameworkCore.Metadata;
 using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
-using demo_asp.net.Entities;
+using DemoAspNet.Entities;
 
 #nullable disable
 
-namespace demoasp.net.Migrations
+namespace DemoAspNet.Migrations
 {
     [DbContext(typeof(PizzaDb))]
     partial class PizzaDbModelSnapshot : ModelSnapshot
@@ -21,7 +21,7 @@ namespace demoasp.net.Migrations
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
 
-            modelBuilder.Entity("demo_asp.net.Models.Pizza", b =>
+            modelBuilder.Entity("DemoAspNet.Models.Pizza", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()

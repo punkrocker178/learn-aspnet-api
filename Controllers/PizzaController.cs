@@ -1,9 +1,9 @@
-using demo_asp.net.Entities;
-using demo_asp.net.Models;
+using DemoAspNet.Entities;
+using DemoAspNet.Models;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 
-namespace demo_asp.net.Controllers;
+namespace DemoAspNet.Controllers;
 [ApiController]
 [Route("api/pizzas")]
 public class PizzaController : ControllerBase

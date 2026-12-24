@@ -1,4 +1,4 @@
-namespace demo_asp.net.Models;
+namespace DemoAspNet.Models;
 
 public class Pizza
 {

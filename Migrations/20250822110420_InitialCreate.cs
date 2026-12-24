@@ -2,7 +2,7 @@
 
 #nullable disable
 
-namespace demoasp.net.Migrations
+namespace DemoAspNet.Migrations
 {
     /// <inheritdoc />
     public partial class InitialCreate : Migration

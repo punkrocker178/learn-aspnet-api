@@ -1,6 +1,6 @@
-using demo_asp.net.Models;
+using DemoAspNet.Models;
 
-namespace demo_asp.net.Services;
+namespace Services;
 public class PizzaService
 {
     static List<Pizza> Pizzas { get; }

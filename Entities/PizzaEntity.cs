@@ -1,7 +1,7 @@
-using demo_asp.net.Models;
+using DemoAspNet.Models;
 using Microsoft.EntityFrameworkCore;
 
-namespace demo_asp.net.Entities;
+namespace DemoAspNet.Entities;
 public class PizzaDb : DbContext
 {
     public PizzaDb(DbContextOptions options) : base(options) { }
